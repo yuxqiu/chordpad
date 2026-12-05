@@ -1,0 +1,16 @@
+[package]
+name = "chordpad-agent"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+chordpad-core = { path = "../chordpad-core" }
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+toml = "1"
+niri-ipc = "=26.4.0"
+wayland-client = "0.31"
+wayland-protocols-misc = { version = "0.3", features = ["client"] }
+xkbcommon = { version = "0.9", default-features = false }
+rustix = { version = "1", features = ["fs", "time"] }
